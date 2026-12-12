@@ -1,6 +1,6 @@
 # Unity Explorer
 
-Shared version 4.9.0 of UnityExplorer for BepInEx5 from sinai-dev.
+Shared version 4.13.6 of UnityExplorer for BepInEx5 from sinai-dev.
 Maintained by the ValheimModding team.
 
 ## About
